@@ -128,19 +128,12 @@ async function main() {
     
     console.log(`Completed!!!!!!!!!`);
     
-    results.forEach(results => {
-        if (r.success) {
-            console.log(` succeeded :  ${r.recipeName}`);
-        } else {
-            console.log(` failed :  ${r.recipeName} -> ${r.error}`);
-        }
-    });
 }
 
 main().catch(console.error);
 
 
-
+//postToFacebook("last test", "https://www.allrecipes.com/thmb/A6lU6UYy1bftlUPnfgz-AJsqMs8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/19894-moms-ice-cream-dessert-VAT-002-4x3-02-ac1bf7fc25b04808abece4885f56d08e.jpg").catch(console.error);
 
 
 
